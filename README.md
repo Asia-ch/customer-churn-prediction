@@ -87,6 +87,22 @@ SHAP explanations describe model associations and do not establish cause-and-eff
 
 ## Streamlit Application Features
 
+
+## Application Screenshots
+
+### 1. Application Overview
+
+![Application Overview](assets/app_overview.jpeg)
+
+### 2. Customer Churn Prediction
+
+![Churn Prediction](assets/churn_prediction.jpeg)
+
+### 3. SHAP Explanation
+
+![SHAP Explanation](assets/shap_explanation.jpeg)
+
+
 - Customer information input form.
 - Customer churn prediction (Yes/No).
 - Churn probability display.
